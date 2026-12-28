@@ -1,38 +1,139 @@
-.App {
-  text-align: center;
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+  box-sizing: border-box;
+  margin: 0;
+}
+body *{
+  font-family: "DM Sans" , sans-serif;
+  box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.banner{
+  width: 100%;
+  height: 1000px;
+  background-size: 100%;
+  background-repeat: no-repeat;
+  object-fit: cover;
+  background-image: url("./banner.jpg");
+  mix-blend-mode: multiply;
+  position: relative;
+  padding: 0 8%;
+  margin-bottom: 100px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.banner::before{
+  content: '';
+  display: block;
+  left: 0;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(45deg ,rgba(0, 0, 0, 0.688) , rgba(0, 0, 0, 0.164));
+  z-index: 1;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.banner-content{
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  padding-top: 120px;
+  z-index: 5;
+  row-gap: 20px;
+}
+.banner-content .banner-title{
   color: white;
+  font-size: 80px;
+  font-weight: 700;
+  width: 500px;
+  z-index: inherit;
+}
+.banner-content .banner-desc{
+  width: 500px;
+  font-weight: 400;
+  font-size: 20px;
+  color: rgb(168, 168, 168);
+  z-index: inherit;
+}
+.banner-part{
+  width: 84%;
+  height: 100px;
+  background-color: white;
+  z-index: 10;
+  position: absolute;
+  bottom: 0;
+  display: flex;
+  align-items: start;
+  padding: 40px;
+}
+.banner-part span{
+  font-size: 20px;
+  font-weight: 700;
+}
+.banner-part span span{
+  margin-left: 15px;
+  color: #FFAC12;
+}
+.gradient-line{
+  width: 170px;
+  height: 5px;
+  border-radius: 2px;
+  background: linear-gradient(90deg , #FFAC12 , black);
 }
 
-.App-link {
-  color: #61dafb;
+.good-hands-block{
+  width: 100%;
+  height: 900px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.good-hands-image{
+  height: 100%;
+  width: 49%;
+  background-size: 100%;
+  background-repeat: no-repeat;
+  background-image: url("lev.png");
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.good-hands-info{
+  width: 49%;
+  height: 80%;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: start;
+  row-gap: 25px;
+  padding-top: 70px;
+}
+
+.good-hands-info .good-hands-title{
+  font-size: 50px;
+  font-weight: 600;
+}
+
+.good-hands-info .good-hands-desc{
+  font-size: 22px;
+  color: rgb(145, 145, 145);
+  width: 600px;
+  line-height: 30px;
+  font-weight: 300;
+  
+}
+
+
+
+
+.good-hands-info button{
+    background-color: black;
+    border: none;
+    color: white;
+    width: 220px;
+    height: 70px;
+    border-radius: 0 20px 0 0 ;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+}
+.good-hands-info button span{
+    color: #FFAC12;
 }
