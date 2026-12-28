@@ -1,5 +1,6 @@
 import Header from "./Components/Header/Header";
 import "./App.css"
+import CardList from "./Components/CardList/CardList";
 function App() {
   return (
     <>
@@ -26,6 +27,77 @@ function App() {
         <span className="good-hands-desc">Torquatos nostros? quos dolores eos, qui dolorem ipsum per se texit, ne ferae quidem se repellere, idque instituit docere sic: omne animal, simul atque integre iudicante itaque aiunt hanc quasi involuta aperiri, altera occulta quaedam et voluptatem accusantium doloremque.</span>
         <button>Work with us <span>→</span></button>
       </div>
+    </div>
+
+    <div className="find-place">
+      <div className="gradient-line"></div>
+      <span className="find-place-title">Find your next place to live</span>
+      <div className="find-place-filters">
+        <div>
+          <span>
+            Looking for
+          </span>  
+          <svg width="12" height="8" viewBox="0 0 12 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M5.76 7.43989C5.44238 7.44028 5.13998 7.30386 4.93008 7.06549L0.220799 1.71253C-0.0887669 1.3436 -0.0471988 0.79502 0.314423 0.476955C0.676045 0.15889 1.22545 0.187683 1.55184 0.541807L5.66976 5.22277C5.69254 5.24876 5.72543 5.26367 5.76 5.26367C5.79457 5.26367 5.82745 5.24876 5.85024 5.22277L9.96816 0.541807C10.1749 0.295406 10.4989 0.180319 10.8148 0.241082C11.1306 0.301845 11.3888 0.528924 11.4894 0.834448C11.59 1.13997 11.5172 1.47601 11.2992 1.71253L6.59136 7.06357C6.3811 7.30252 6.07829 7.43959 5.76 7.43989Z" fill="black"/>
+          </svg>
+        </div>
+        <div>
+          <span>
+            Location
+          </span>  
+          <svg width="12" height="8" viewBox="0 0 12 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M5.76 7.43989C5.44238 7.44028 5.13998 7.30386 4.93008 7.06549L0.220799 1.71253C-0.0887669 1.3436 -0.0471988 0.79502 0.314423 0.476955C0.676045 0.15889 1.22545 0.187683 1.55184 0.541807L5.66976 5.22277C5.69254 5.24876 5.72543 5.26367 5.76 5.26367C5.79457 5.26367 5.82745 5.24876 5.85024 5.22277L9.96816 0.541807C10.1749 0.295406 10.4989 0.180319 10.8148 0.241082C11.1306 0.301845 11.3888 0.528924 11.4894 0.834448C11.59 1.13997 11.5172 1.47601 11.2992 1.71253L6.59136 7.06357C6.3811 7.30252 6.07829 7.43959 5.76 7.43989Z" fill="black"/>
+          </svg>
+        </div>
+        <div>
+          <span>
+            Property Type 
+          </span> 
+          <svg width="12" height="8" viewBox="0 0 12 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M5.76 7.43989C5.44238 7.44028 5.13998 7.30386 4.93008 7.06549L0.220799 1.71253C-0.0887669 1.3436 -0.0471988 0.79502 0.314423 0.476955C0.676045 0.15889 1.22545 0.187683 1.55184 0.541807L5.66976 5.22277C5.69254 5.24876 5.72543 5.26367 5.76 5.26367C5.79457 5.26367 5.82745 5.24876 5.85024 5.22277L9.96816 0.541807C10.1749 0.295406 10.4989 0.180319 10.8148 0.241082C11.1306 0.301845 11.3888 0.528924 11.4894 0.834448C11.59 1.13997 11.5172 1.47601 11.2992 1.71253L6.59136 7.06357C6.3811 7.30252 6.07829 7.43959 5.76 7.43989Z" fill="black"/>
+          </svg>
+        </div>
+        <div>
+          <span>
+            Price
+          </span>  
+          <svg width="12" height="8" viewBox="0 0 12 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M5.76 7.43989C5.44238 7.44028 5.13998 7.30386 4.93008 7.06549L0.220799 1.71253C-0.0887669 1.3436 -0.0471988 0.79502 0.314423 0.476955C0.676045 0.15889 1.22545 0.187683 1.55184 0.541807L5.66976 5.22277C5.69254 5.24876 5.72543 5.26367 5.76 5.26367C5.79457 5.26367 5.82745 5.24876 5.85024 5.22277L9.96816 0.541807C10.1749 0.295406 10.4989 0.180319 10.8148 0.241082C11.1306 0.301845 11.3888 0.528924 11.4894 0.834448C11.59 1.13997 11.5172 1.47601 11.2992 1.71253L6.59136 7.06357C6.3811 7.30252 6.07829 7.43959 5.76 7.43989Z" fill="black"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    
+    <CardList/>
+
+
+    <div className="good-hands-block">
+      
+      <div className="good-hands-info good-hands-info2">
+        <div className="gradient-line"></div>
+        <span className="good-hands-title">You’re in good hands</span>
+        <span className="good-hands-desc">Torquatos nostros? quos dolores eos, qui dolorem ipsum per se texit, ne ferae quidem se repellere, idque instituit docere sic: omne animal, simul atque integre iudicante itaque aiunt hanc quasi involuta aperiri, altera occulta quaedam et voluptatem accusantium doloremque.</span>
+        <button>Work with us <span>→</span></button>
+      </div>
+      <div className="good-hands-image2">
+
+      </div>
+    </div>
+
+    <div className="good-hands-block3">
+      
+      <div className="good-hands3-info">
+        <div className="gradient-line"></div>
+        <span className="good-hands3-title">You’re in good hands</span>
+        <span className="good-hands3-desc">Torquatos nostros? quos dolores eos, qui dolorem ipsum per se texit, ne ferae quidem se repellere, idque instituit docere sic: omne animal, simul atque integre iudicante itaque aiunt hanc quasi involuta aperiri, altera occulta quaedam et voluptatem accusantium doloremque.</span>
+        <button>Work with us <span>→</span></button>
+      </div>
+    </div>
+    
+    <div className="client-desc">
+      <div className="gradient-line"></div>
+      <span>“Certe, inquam, pertinax non existimant oportere exquisitis rationibus conquisitis de quo enim ipsam. Torquem detraxit hosti et quidem faciunt, ut aut.”</span>
     </div>
     </>
   );
