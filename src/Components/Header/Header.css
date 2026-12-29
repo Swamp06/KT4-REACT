@@ -4,7 +4,7 @@ header{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: black;
+    background: linear-gradient(45deg , black , #271A00);
     padding: 0 8%;
 }
 .nav_bar{
@@ -16,9 +16,12 @@ header{
     font-size: 16px;
     font-weight: 600;
 }
-.nav_bar a{
+.nav_bar .Link{
     cursor: pointer;
+    color: white;
+    text-decoration: none;
 }
+
 .nav_bar button{
     background-color: #FFAC12;
     border: none;

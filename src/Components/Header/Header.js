@@ -1,17 +1,18 @@
 import React from 'react'
 import "./Header.css"
+import { Link } from 'react-router-dom'
 export default function Header() {
   return (
     <header>
         <div className='logo'>
-            <a><img src='./images/logo.png'/></a>
+            <Link className='Link' to={"/"}><img src='./images/logo.png'/></Link>
         </div>
         <div className='nav_bar'>
-            <a>Home</a>
-            <a>Contact</a>
-            <a>About</a>
-            <a>Products</a>
-            <button>Work with us <span>→</span></button>
+            <Link className='Link' to={"/"}>Home</Link>
+            <Link className='Link' to={"/page2"}>Page2</Link>
+            <Link className='Link' to={"/about"}>About</Link>
+            <Link className='Link' to={"/register"}>Register</Link>
+            <Link className='Link' to={"/login"}><button>Login <span>→</span></button></Link>
         </div>
     </header>
   )

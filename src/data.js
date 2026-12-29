@@ -48,3 +48,29 @@ export const cards = [
         image: "./images/cards/house5.png"
     },
 ]
+
+export const features = Array(15).fill("Air Conditioning")
+
+export const images = [
+    {
+        image: "./images/small-images/image2.png"
+    },
+    {
+        image: "./images/small-images/image3.png"
+    },
+    {
+        image: "./images/small-images/image4.png"
+    },
+    {
+        image: "./images/small-images/image5.png"
+    },
+    {
+        image: "./images/small-images/image6.png"
+    },
+    {
+        image: "./images/small-images/image7.png"
+    },
+    {
+        image: "./images/small-images/image8.png"
+    },
+]
